@@ -1,2 +1,5 @@
-Looking for how to use Shapeshifter better? You're in the right place! Click one of these wiki links below to read more:
-* [Copying and pasting](https://github.com/ffMathy/Shapeshifter/wiki/How-to-Copy-and-Paste)
+# Copying and pasting
+* Select something and copy it either through right clicking, or Control + C
+* Hold Control + V to trigger the Shapeshifter overlay
+* Use the Up and Down arrows to select the item you want to paste 
+* Release Control and V and it will paste that item!
