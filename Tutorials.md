@@ -1,0 +1,1 @@
+* [How to Copy and Paste](https://github.com/ffMathy/Shapeshifter/wiki/How-to-Copy-and-Paste)
