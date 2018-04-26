@@ -1,7 +1,7 @@
 # Welcome to the Shapeshifter wiki!
 We'll store all the documents explaining it's function tutorials, and use cases for Shapeshifter.
 
-## [Read tutorials](https://github.com/ffMathy/Shapeshifter/wiki/Tutorials)
+## [Usage](https://github.com/ffMathy/Shapeshifter/wiki/Usage)
 
 How to install and operate Shapeshifter in your workflow.
 
