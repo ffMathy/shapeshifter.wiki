@@ -4,7 +4,7 @@ All log entries are written to `%TEMP%\Shapeshifter\Shapeshifter.log`.
 ## Viewing
 Logs can be easily accessed by right-clicking the Shapeshifter tray icon and clicking "Show log file". This will open the log file in your default text editor.
 
-## Submitting logs
+## Submitting
 When reporting an issue, it can sometimes be a good idea to include the log entries for approximately the time that the issue occured.
 
 1. View the log file as described earlier.
