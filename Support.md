@@ -1,0 +1,1 @@
+[How To Submit Logs](https://github.com/ffMathy/Shapeshifter/wiki/How-to-Submit-Logs)
