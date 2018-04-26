@@ -1,1 +1,2 @@
+Looking for how to use Shapeshifter better? You're in the right place! Click one of these wiki links below to read more:
 * [How to Copy and Paste](https://github.com/ffMathy/Shapeshifter/wiki/How-to-Copy-and-Paste)
