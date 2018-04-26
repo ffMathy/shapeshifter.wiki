@@ -3,4 +3,4 @@ We'll store all the documents explaining it's function tutorials, and use cases 
 
 ### [Get Support](https://github.com/ffMathy/Shapeshifter/wiki/Support)
 
-### Read Tutorials
+### [Read Tutorials](https://github.com/ffMathy/Shapeshifter/wiki/Tutorials)
